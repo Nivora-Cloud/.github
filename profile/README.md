@@ -1,0 +1,32 @@
+# Nivora Cloud
+
+**Software engineering & product development**
+
+Nivora Cloud is a portfolio of business software, intelligent automation and infrastructure engineering projects, developed by [Mahir Serdar](https://github.com/mahir-serdar).
+
+## Selected projects
+
+| Project | Engineering focus | Core technologies |
+| --- | --- | --- |
+| Server Manager | Server administration and deployment tooling | Python, CustomTkinter, SSH, Docker |
+| TopluYaşam | Property and residential community management | TypeScript, Next.js, SQL |
+| CampFlow | Local-first document capture and OCR | Python, OpenCV, Tesseract |
+| Moola Event | Event operations and business workflows | TypeScript, React, Next.js |
+| FişAkış | AI-assisted receipt and expense management | TypeScript, Next.js, AI, WhatsApp integrations |
+| Nivora Bridge | Bilingual product portfolio and reusable frontend components | TypeScript, React, Next.js |
+
+Projects are at different development stages. Public source editions are released selectively; internal repositories, operational data and commercial material remain private.
+
+## Engineering focus
+
+- Multi-tenant applications and domain-driven business workflows
+- Backend services, REST APIs and database design
+- AI-assisted document processing and automation
+- Linux infrastructure, containerized applications and deployment tooling
+- Automated tests, reproducible builds and security-conscious development
+
+## Contact
+
+[Mahir Serdar — GitHub](https://github.com/mahir-serdar) · [LinkedIn](https://www.linkedin.com/in/mahir-serdar/)
+
+Open to software engineering and technical collaboration opportunities.
