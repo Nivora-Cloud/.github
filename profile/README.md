@@ -12,10 +12,10 @@ Nivora Cloud is a portfolio of business software, intelligent automation and inf
 | TopluYaşam | Property and residential community management | TypeScript, Next.js, SQL |
 | CampFlow | Local-first document capture and OCR | Python, OpenCV, Tesseract |
 | Moola Event | Event operations and business workflows | TypeScript, React, Next.js |
-| FişAkış | AI-assisted receipt and expense management | TypeScript, Next.js, AI, WhatsApp integrations |
-| Nivora Bridge | Bilingual product portfolio and reusable frontend components | TypeScript, React, Next.js |
+| **[FişAkış — code samples](https://github.com/Nivora-Cloud/fisakis-portfolio)** | AI-assisted receipt and expense management | TypeScript, Next.js, AI, WhatsApp integrations |
+| **[Nivora Bridge — frontend source](https://github.com/Nivora-Cloud/bridge-portfolio)** | Bilingual product portfolio and reusable frontend components | TypeScript, React, Next.js |
 
-Projects are at different development stages. Public source editions are released selectively; internal repositories, operational data and commercial material remain private.
+Projects are at different development stages. The linked public portfolio editions are available for review; internal repositories, operational data and commercial material remain private.
 
 ## Engineering focus
 
